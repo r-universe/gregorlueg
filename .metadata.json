@@ -1,9 +1,5 @@
 [
   {
-    "package": "bixverse",
-    "releasetag": true
-  },
-  {
     "package": "bixverse.plots",
     "releasetag": true
   },
