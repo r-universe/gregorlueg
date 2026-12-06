@@ -4,7 +4,7 @@
 	branch = HEAD
 [submodule "annsearchR"]
 	path = annsearchR
-	url = https://github.com/GregorLueg/annsearchR
+	url = https://github.com/bixverse/annsearchR
 	branch = v0.3.0
 [submodule "bixverse"]
 	path = bixverse
