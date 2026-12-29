@@ -20,13 +20,13 @@
 	branch = v0.4.0
 [submodule "devforge"]
 	path = devforge
-	url = https://github.com/GregorLueg/devforge
+	url = https://github.com/bixverse/devforge
 	branch = v0.0.8
 [submodule "genewalkR"]
 	path = genewalkR
-	url = https://github.com/GregorLueg/genewalkR
+	url = https://github.com/bixverse/genewalkR
 	branch = v0.2.4
 [submodule "manifoldsR"]
 	path = manifoldsR
-	url = https://github.com/GregorLueg/manifoldsR
+	url = https://github.com/bixverse/manifoldsR
 	branch = main
