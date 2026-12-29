@@ -21,7 +21,7 @@
 [submodule "devforge"]
 	path = devforge
 	url = https://github.com/bixverse/devforge
-	branch = v0.0.8
+	branch = v0.1.0
 [submodule "genewalkR"]
 	path = genewalkR
 	url = https://github.com/bixverse/genewalkR
